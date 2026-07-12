@@ -1,0 +1,5 @@
+[2026-06-10 09:00:01] [NEW CANDIDATE] Enrolled: Abhay Singh | Roll: CO23318 | Email: abhay123@gmail.com | CGPA: 9.6 | Backlogs: 0
+[2026-06-12 17:50:22] [NEW DRIVE] Published: infosis | Role: frontend developer | Package: 50 LPA | Min CGPA: 9 | Max Backlogs: 1
+[2026-07-12 10:09:57] [NEW DRIVE] Published: microsoft | Role: web developer | Package: 9 LPA | Min CGPA: 7.3 | Max Backlogs: 1
+[2026-07-12 10:11:02] [NEW CANDIDATE] Enrolled: Simran Madaan | Roll: CO23345 | Email: cyz@gmail.com | CGPA: 5 | Backlogs: 1
+[2026-07-12 10:11:32] [NEW DRIVE] Published: jai maa ambe company | Role: bhakti | Package: 5 LPA | Min CGPA: 4 | Max Backlogs: 1
